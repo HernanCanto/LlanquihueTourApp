@@ -1,7 +1,6 @@
 package model;
 
-public class Persona {
-
+public class Persona extends RecursoAgencia {
     private String nombre;
     private String rut;
     private Direccion direccion;
@@ -11,19 +10,15 @@ public class Persona {
         this.rut = rut;
         this.direccion = direccion;
     }
-
     public String getNombre() {
         return nombre;
     }
-
     public void setNombre(String nombre) {
         this.nombre = nombre;
     }
-
-    public String getRut() {
+    public String getRut(){
         return rut;
     }
-
     public void setRut(String rut) {
         this.rut = rut;
     }
@@ -35,7 +30,6 @@ public class Persona {
     public void setDireccion(Direccion direccion) {
         this.direccion = direccion;
     }
-
     @Override
     public String toString() {
         return "Nombre: " + nombre +

@@ -1,24 +1,13 @@
 package app;
 
-import service.GestionPersonas;
+import ui.MenuGUI;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        GestionPersonas gestion =
-                new GestionPersonas();
+        MenuGUI menu = new MenuGUI();
 
-        gestion.cargarGuias();
-
-        System.out.println(
-                "LISTA DE GUIAS");
-
-        gestion.mostrarGuias();
-
-        System.out.println();
-
-        gestion.buscarGuia(
-                "Ana Ruiz");
+        menu.iniciar();
     }
 }
